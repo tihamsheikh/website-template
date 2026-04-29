@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+
+    <!--Bootstrap CSS-->
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+    <!--Custom CSS-->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--Navbar section-->
+    <section class="navbar-section">
+        <nav class="navbar navbar-expand-lg bg-success py-2">
+            <div class="container">
+                <a class="navbar-brand fs-2 fw-bold text-dark" href="#">Agricultural Information Hub</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link fs-4" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fs-4" href="guides.html">Guides</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fs-4" href="details.html">Details</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fs-4" href="control.html">Control</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active fs-4" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </section>
+
+    <section class="header-section my-1">
+        <div class="container">
+            <img src="images/heading.png" alt="Snow" style="width:100%; height: 200px;">
+            <div class="centered">
+                <h1>Farming Guide 2026</h1>
+                <h3>Feel free to contact us</h3>
+            </div>
+        </div>
+    </section>
+
+
+    <!--Contact Section-->
+    <section class="contact-section">
+        <div class="container">
+            <div class="row my-5">
+                <div class="flex-column col-lg-6 col-sm-12">
+                    <div class="card" style="height: 540px;">
+                        <div class="card-body">
+                            <h2 class="card-title mb-4">Direct Contact</h2>
+                            <p><strong>Phone: </strong><a href="tel:+124 3436 645">+124 3436 645</a></p>
+                            <p><strong>Email: </strong><a href="mailto:example@gmail.com">example@gmail.com</a></p>
+                            <p><strong>Address: </strong>Dhaka, Bangladesh</p>
+                            <p><strong>Extension Services: </strong></p>
+                            <ul>
+                                <li>Service 1</li>
+                                <li>Service 2</li>
+                                <li>Service 3</li>
+                                <li>Service 4</li>
+                                <li>Service 5</li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="flex-column col-lg-6 col-sm-12">
+                    <div class="card p-3">
+                        <form id="contact-form">
+                            <h2 class="card-title mb-4">Contact Us</h2>
+                            <div class="mb-3">
+                                <label for="exampleInputEmail1" class="form-label">Name</label>
+                                <input type="text" class="form-control" id="exampleInputName"
+                                    aria-describedby="emailHelp">
+                            </div>
+                            <div class="mb-3">
+                                <label for="exampleInputEmail1" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="exampleInputEmail1"
+                                    aria-describedby="emailHelp">
+                            </div>
+                            <div class="mb-3">
+                                <label for="exampleFormControlTextarea1" class="form-label">Turjal expertag</label>
+                                <textarea class="form-control" style="height: 100px; resize: none;" id="exampleFormControlTextarea1" rows="3"></textarea>
+                            </div>
+                            <div class="mb-3">
+                                <label for="formFile" class="form-label">Upload a file</label>
+                                <input class="form-control" type="file" id="formFile">
+                            </div>
+                            <button type="submit" class="btn btn-primary">Submit</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer></footer>
+
+    <footer class="py-2 text-white bg-dark text-center">
+            &copy; 2026 Fardin Sheikh | All Rights Reserved.
+            <div id="timePlace"></div>
+    </footer>
+    
+    
+    <!--Bootstrap Js-->
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+    <script>
+        function live_time(){
+            const time = new Date();
+            document.getElementById("timePlace").textContent = time;
+        }       
+
+        live_time();
+        setInterval(live_time, 1000);
+
+    </script>
+
+</body>
+
+</html>
